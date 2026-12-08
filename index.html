@@ -923,57 +923,104 @@
             </script>
         </section>
         
-                <!-- MUSIC & SONGWRITING CARD WITH ALBUM SLIDESHOW -->
-                <div class="feature-card">
-                    <div>
-                        <h3>Music &amp; Songwriting</h3>
-                        
-                        <div class="card-slideshow" id="musicSlideshow">
-                            <img src="epexegesis.jpg" alt="Epexegesis" class="card-slide active" data-caption="Epexegesis (Solo Album, 2021)">
-                            <img src="aaronmlittle_solo.jpg" alt="Solo Debut" class="card-slide" data-caption="Debut Solo Album (2005)">
-                            <img src="aksour.jpg" alt="AK Sour" class="card-slide" data-caption="AK Sour - Self-Titled">
-                            <img src="aksour-welldone.jpg" alt="AK Sour Well Done" class="card-slide" data-caption="AK Sour - Well Done">
-                            <img src="aksour-etg.jpg" alt="AK Sour ETG" class="card-slide" data-caption="AK Sour - ETG Release">
-                            <img src="duck-sauce.jpg" alt="Duck Sauce" class="card-slide" data-caption="Duck - Sauce (1993–1997)">
-                            <img src="duck-opportunities.jpg" alt="Duck Opportunities" class="card-slide" data-caption="Duck - Tuppence &amp; Opportunities">
-                            
-                            <button class="slide-btn slide-prev" onclick="moveSlide('musicSlideshow', -1)" aria-label="Previous">&#10094;</button>
-                            <button class="slide-btn slide-next" onclick="moveSlide('musicSlideshow', 1)" aria-label="Next">&#10095;</button>
-                        </div>
-                        <div class="slide-caption-small" id="musicSlideshow-caption">Epexegesis (Solo Album, 2021)</div>
+<!-- MUSIC & SONGWRITING SIDE BY SIDE -->
+        <section id="music-songwriting-row">
+            <style>
+                #music-songwriting-row .music-songwriting-grid {
+                    display: grid;
+                    grid-template-columns: repeat(2, minmax(0, 544px));
+                    justify-content: center;
+                    gap: 2rem;
+                }
 
-                        <p>The catalog includes <em>Epexegesis</em> and archival releases with the bands AK Sour and Duck. Stream the mastered tracks and browse full release histories at <a href="https://www.aaronmlittlemusic.com" target="_blank">aaronmlittlemusic.com</a>.</p>
+                #music-songwriting-row .music-songwriting-panel {
+                    width: 100%;
+                    max-width: 544px;
+                }
+
+                #music-songwriting-row .music-songwriting-panel h2,
+                #music-songwriting-row .music-songwriting-panel h3 {
+                    font-family: 'Cinzel', serif;
+                    color: var(--accent);
+                    letter-spacing: 1px;
+                    margin-top: 0;
+                }
+
+                #music-songwriting-row .music-songwriting-panel h2 {
+                    font-size: 1.5rem;
+                    margin-bottom: 1rem;
+                }
+
+                #music-songwriting-row .music-songwriting-panel h3 {
+                    font-size: 1.2rem;
+                    margin-bottom: 0.5rem;
+                }
+
+                #music-songwriting-row .music-songwriting-media {
+                    width: 100%;
+                    max-width: 480px;
+                    aspect-ratio: 16 / 10;
+                    overflow: hidden;
+                    border-radius: 6px;
+                    border: 1px solid var(--border);
+                    box-shadow: var(--image-shadow);
+                    background: var(--thumb-bg);
+                    margin-bottom: 1.15rem;
+                }
+
+                #music-songwriting-row .music-songwriting-media img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    display: block;
+                }
+
+                #music-songwriting-row .feature-card {
+                    width: 100%;
+                    max-width: 100%;
+                }
+
+                #music-songwriting-row .feature-card p {
+                    max-width: 480px;
+                }
+
+                @media (max-width: 960px) {
+                    #music-songwriting-row .music-songwriting-grid {
+                        grid-template-columns: minmax(0, 544px);
+                    }
+                }
+            </style>
+
+            <div class="music-songwriting-grid">
+                <!-- MUSIC -->
+                <div class="music-songwriting-panel" id="music-panel">
+                    <h2>Music</h2>
+                    <div class="feature-card">
+                        <div>
+                            <div class="music-songwriting-media">
+                                <img src="MUSIC_IMAGE_FILENAME.jpg" alt="Music" onerror="this.closest('.music-songwriting-media').style.display='none'">
+                            </div>
+                            <h3>Recorded Releases & Studio Work</h3>
+                            <p>Add your music overview here—band and solo releases, studio production, and streaming links.</p>
+                        </div>
+                        <a href="https://aaronmlittlemusic.com" target="_blank" class="card-btn">Listen & Explore</a>
                     </div>
-                    <a href="https://www.aaronmlittlemusic.com" target="_blank" class="card-btn">Visit Music Site</a>
                 </div>
 
-                <!-- MINISTRY AT BRIDGE CARD WITH GUITAR/WORSHIP SLIDESHOW -->
-                <div class="feature-card">
-                    <div>
-                        <h3>Ministry at Bridge</h3>
-
-                        <div class="card-slideshow" id="bridgeSlideshow">
-                            <img src="01.jpg" alt="Bridge Worship 1" class="card-slide active" data-caption="Worship at Bridge Church">
-                            <img src="02.jpg" alt="Bridge Worship 2" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="03.jpg" alt="Bridge Worship 3" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="04.jpg" alt="Bridge Worship 4" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="05.jpg" alt="Bridge Worship 5" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="06.jpg" alt="Bridge Worship 6" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="07.jpg" alt="Bridge Worship 7" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="08.jpg" alt="Bridge Worship 8" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="09.jpg" alt="Bridge Worship 9" class="card-slide" data-caption="Worship at Bridge Church">
-                            <img src="10.jpg" alt="Bridge Worship 10" class="card-slide" data-caption="Worship at Bridge Church">
-                            
-                            <button class="slide-btn slide-prev" onclick="moveSlide('bridgeSlideshow', -1)" aria-label="Previous">&#10094;</button>
-                            <button class="slide-btn slide-next" onclick="moveSlide('bridgeSlideshow', 1)" aria-label="Next">&#10095;</button>
+                <!-- SONGWRITING -->
+                <div class="music-songwriting-panel" id="songwriting-panel">
+                    <h2>Songwriting</h2>
+                    <div class="feature-card">
+                        <div>
+                            <div class="music-songwriting-media">
+                                <img src="SONGWRITING_IMAGE_FILENAME.jpg" alt="Songwriting" onerror="this.closest('.music-songwriting-media').style.display='none'">
+                            </div>
+                            <h3>Original Tracks & Catalog</h3>
+                            <p>Add your songwriting overview here—original rock tracks, arrangements, and catalog details.</p>
                         </div>
-                        <div class="slide-caption-small" id="bridgeSlideshow-caption">Worship at Bridge Church</div>
-
-                        <p>Most Sundays Aaron is on guitar, leading worship with the team at Bridge Church Greenbrier in Chesapeake, Virginia. He also leads a <a href="https://bridgechurchva.churchcenter.com/groups/gb-campus/bridge-builders-men-s-group" target="_blank">weekly men’s Bible study</a> there on Fridays.</p>
+                        <a href="https://aaronmlittlemusic.com" target="_blank" class="card-btn">View Songs</a>
                     </div>
-                    <a href="https://www.instagram.com/bridgechurchgb/" target="_blank" class="card-btn">Bridge Church GB</a>
                 </div>
-
             </div>
         </section>
 
