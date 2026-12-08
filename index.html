@@ -662,9 +662,14 @@
                     display: block;
                 }
 
+                .work-carousel-slide.feature-card {
+                    width: fit-content;
+                    max-width: 100%;
+                }
+
                 .work-thumb-wrap {
-                    width: 100%;
-                    max-width: 480px;
+                    width: 480px;
+                    max-width: 100%;
                     aspect-ratio: 16 / 10;
                     overflow: hidden;
                     border-radius: 6px;
@@ -679,6 +684,11 @@
                     height: 100%;
                     object-fit: cover;
                     display: block;
+                }
+
+                .work-carousel-slide.feature-card h3,
+                .work-carousel-slide.feature-card p:not(.slide-caption-small) {
+                    max-width: 480px;
                 }
             </style>
 
@@ -823,93 +833,7 @@
                     <div class="feature-card work-carousel-slide">
                         <div>
                             <div class="work-thumb-wrap">
-                                <img src="prince-of-peace-division-HDV.jpg" alt="The Prince of Peace Doubles Down on Division" onerror="this.closest('.work-thumb-wrap').style.display='none'">
-                            </div>
-                            <h3>The Prince of Peace Doubles Down on Division</h3>
-                          
-                            <p>A fantasy football league with my church friends shows how quickly division can happen. In Luke 12:49–53, Jesus says following Him brings a far deeper divide.</p>
-                        </div>
-                        <a href="https://cbn.com/devotions/prince-peace-doubles-down-division" target="_blank" class="card-btn">Read Devotional</a>
-                    </div>
-
-                    <div class="feature-card work-carousel-slide">
-                        <div>
-                            <div class="work-thumb-wrap">
-                                <img src="airport-waiting-luggage-HDV.jpg" alt="A Stranger in a Strange Land" onerror="this.closest('.work-thumb-wrap').style.display='none'">
-                            </div>
-                            <h3>A Stranger in a Strange Land</h3>
-                         
-                            <p>A tale of finding my way to an airport in the Netherlands without speaking the language, and how, with God on our side, no obstacle can defeat us (Matthew 27:62–67).</p>
-                        </div>
-                        <a href="https://cbn.com/devotions/stranger-strange-land" target="_blank" class="card-btn">Read Devotional</a>
-                    </div>
-
-                    <div class="feature-card work-carousel-slide">
-                        <div>
-                            <div class="work-thumb-wrap">
-                                <img src="exceptional-grace-HDV.jpg" alt="Exceptional Grace, Exceptional Gratitude" onerror="this.closest('.work-thumb-wrap').style.display='none'">
-                            </div>
-                            <h3>Exceptional Grace, Exceptional Gratitude</h3>
-                         
-                            <p>Some seats feel too good to belong to you. A look back at NBA All-Star weekends in the 1990s leads to Titus 2:11–15 and the grace that gives us a seat at God’s table.</p>
-                        </div>
-                        <a href="https://cbn.com/devotions/exceptional-grace-exceptional-gratitude" target="_blank" class="card-btn">Read Devotional</a>
-                    </div>
-
-                    <div class="feature-card work-carousel-slide">
-                        <div>
-                            <div class="work-thumb-wrap">
-                                <img src="adult-child-holding-hands-1200.png" alt="God Always Keeps His Promises" onerror="this.closest('.work-thumb-wrap').style.display='none'">
-                            </div>
-                            <h3>God Always Keeps His Promises</h3>
-                           
-                            <p>From God’s promise to David in 2 Kings 8:19 to a personal story, a reminder that God keeps His promise never to leave or forsake us.</p>
-                        </div>
-                        <a href="https://cbn.com/devotions/god-always-keeps-his-promises" target="_blank" class="card-btn">Read Devotional</a>
-                    </div>
-
-                    <div class="feature-card work-carousel-slide">
-                        <div>
-                            <div class="work-thumb-wrap">
-                                <img src="handyman-window-repair-1200.png" alt="The Thankful Heart" onerror="this.closest('.work-thumb-wrap').style.display='none'">
-                            </div>
-                            <h3>The Thankful Heart</h3>
-                           
-                            <p>A home repair surprise right before Thanksgiving had me anything but grateful. This devotional draws on 1 Peter 3:15 about keeping hope and thankfulness when circumstances look bleak.</p>
-                        </div>
-                        <a href="https://cbn.com/devotions/thankful-heart" target="_blank" class="card-btn">Read Devotional</a>
-                    </div>
-                </div>
-
-                <p class="about-text" style="margin-top: 1.25rem;">Check out the rest of my devotionals at <a href="https://www1.cbn.com/profiles/Little-Aaron" target="_blank" style="color: var(--accent);">www1.cbn.com/profiles/Little-Aaron</a>.</p>
-            </div>
-
-            <script>
-                const workCarousels = {};
-                document.querySelectorAll('.work-carousel').forEach(carousel => {
-                    const id = carousel.id;
-                    const slides = carousel.querySelectorAll('.work-carousel-slide');
-                    workCarousels[id] = {
-                        currentIndex: 0,
-                        slides,
-                        counter: document.getElementById(`${id}-counter`)
-                    };
-                });
-
-                function moveWorkSlide(carouselId, direction) {
-                    const wc = workCarousels[carouselId];
-                    if (!wc || !wc.slides.length) return;
-
-                    wc.slides[wc.currentIndex].classList.remove('active');
-                    wc.currentIndex = (wc.currentIndex + direction + wc.slides.length) % wc.slides.length;
-                    wc.slides[wc.currentIndex].classList.add('active');
-
-                    if (wc.counter) {
-                        wc.counter.textContent = `${wc.currentIndex + 1} / ${wc.slides.length}`;
-                    }
-                }
-            </script>
-        </section>
+                                <img src="prince-of-peace-division-HDV.jpg" alt="The Prince of Peace Doubles Down on
         <!-- PROJECTS & VENTURES -->
         <section>
             <h2>Creative Ventures &amp; Ministry</h2>
