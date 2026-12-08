@@ -590,128 +590,270 @@
         </section>
 
 <!-- SELECTED WORK SECTION -->
-        <section>
+
+        <!-- SELECTED WORK SECTION -->
+        <section id="selected-work">
             <h2>Selected Work</h2>
-            <p class="about-text" style="margin-bottom: 2rem;">I’ve spent my career telling stories, and these are some of the more recent from my time with CBN Israel and The 700 Club. Each one is about real people and their real courage, and I’m honored I got to help tell them.</p>
+            <p class="about-text" style="margin-bottom: 2rem;">I’ve spent my career telling stories, and these are some of my favorites from my time with CBN Israel and The 700 Club. Some I wrote, produced and edited start to finish; others I voiced and produced. Each one is about real people and their real courage, and I’m honored I got to help tell them. Have a look, and thanks for stopping by.</p>
 
-            <h3 style="font-family: 'Cinzel', serif; font-size: 1.35rem; color: var(--accent); margin-bottom: 1.25rem; letter-spacing: 1px;">Stories I Wrote, Produced and Edited</h3>
-            <div class="card-grid" style="margin-bottom: 2.5rem;">
-                <div class="feature-card">
-                    <div>
-                        <h3>An Unlikely Bond Born from Terror</h3>
-                        <p>When a joyous school reunion at the Nova Music Festival turned into a waking nightmare, Shalev found himself running for his life across miles of open fields. In his darkest moment, an unexpected hero saved his life and sparked a bond that restored his faith in humanity.</p>
+            <style>
+                .work-carousel-header {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 1rem;
+                    margin-bottom: 1rem;
+                    flex-wrap: wrap;
+                }
+
+                .work-carousel-header h3 {
+                    font-family: 'Cinzel', serif;
+                    font-size: 1.3rem;
+                    color: var(--accent);
+                    letter-spacing: 1px;
+                    margin: 0;
+                }
+
+                .work-carousel-controls {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.6rem;
+                }
+
+                .work-carousel-counter {
+                    font-size: 0.8rem;
+                    color: var(--text-muted);
+                    letter-spacing: 1px;
+                    min-width: 3.5rem;
+                    text-align: center;
+                }
+
+                .work-carousel-btn {
+                    background: var(--bg-card);
+                    backdrop-filter: blur(12px);
+                    -webkit-backdrop-filter: blur(12px);
+                    border: 1px solid var(--border);
+                    color: var(--text-main);
+                    width: 34px;
+                    height: 34px;
+                    border-radius: 50%;
+                    cursor: pointer;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 0.9rem;
+                    box-shadow: var(--box-shadow);
+                    transition: all 0.2s ease;
+                }
+
+                .work-carousel-btn:hover {
+                    background-color: var(--accent);
+                    color: var(--bg-deep);
+                    border-color: var(--accent);
+                }
+
+                .work-carousel-track {
+                    position: relative;
+                }
+
+                .work-carousel-slide {
+                    display: none;
+                }
+
+                .work-carousel-slide.active {
+                    display: block;
+                }
+            </style>
+
+            <!-- 1. STORIES I WROTE, PRODUCED AND EDITED CAROUSEL -->
+            <div class="work-carousel" id="wroteProducedCarousel" style="margin-bottom: 2.25rem;">
+                <div class="work-carousel-header">
+                    <h3>Stories I Wrote, Produced and Edited</h3>
+                    <div class="work-carousel-controls">
+                        <button type="button" class="work-carousel-btn" onclick="moveWorkSlide('wroteProducedCarousel', -1)" aria-label="Previous story">❮</button>
+                        <span class="work-carousel-counter" id="wroteProducedCarousel-counter">1 / 4</span>
+                        <button type="button" class="work-carousel-btn" onclick="moveWorkSlide('wroteProducedCarousel', 1)" aria-label="Next story">❯</button>
                     </div>
-                    <a href="https://cbn.com/article/israel/unlikely-bond-born-terror" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                 </div>
 
-                <div class="feature-card">
-                    <div>
-                        <h3>Voices of October 7th: Survival on the Border</h3>
-                        <p>Survivors of the October 7 attacks share deeply personal accounts of resilience and survival. Their stories speak of trauma, the power of unexpected heroes, and a shared determination to rebuild hope out of the ruins.</p>
+                <div class="work-carousel-track">
+                    <div class="feature-card work-carousel-slide active">
+                        <div>
+                            <h3>An Unlikely Bond Born from Terror</h3>
+                            <p class="slide-caption-small">Role: Wrote, Produced & Edited • 700 Club Israel (Oct 4, 2026)</p>
+                            <p>When a joyous school reunion at the Nova Music Festival turned into a waking nightmare, Shalev found himself running for his life across miles of open fields. In his darkest moment, an unexpected hero saved his life and sparked a bond that restored his faith in humanity.</p>
+                        </div>
+                        <a href="https://cbn.com/article/israel/unlikely-bond-born-terror" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                     </div>
-                    <a href="https://cbn.com/article/israel/voices-october-7th-survival-border" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
-                </div>
 
-                <div class="feature-card">
-                    <div>
-                        <h3>The Lone Israeli Voice on Arabic Television</h3>
-                        <p>Ashley Key sits down with Idit Bar, the only Israeli woman who appears regularly on Arab platforms. Idit shares her story and talks about the spread of antisemitism and division with the Arab world. It was a harder interview, with background noise and a language barrier, so this one took some serious audio work in post.</p>
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>Voices of October 7th: Survival on the Border</h3>
+                            <p class="slide-caption-small">Role: Wrote, Produced & Edited • The 700 Club (Oct 7, 2026)</p>
+                            <p>Survivors of the October 7 attacks share deeply personal accounts of resilience and survival. Their stories speak of trauma, the power of unexpected heroes, and a shared determination to rebuild hope out of the ruins.</p>
+                        </div>
+                        <a href="https://cbn.com/article/israel/voices-october-7th-survival-border" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                     </div>
-                    <a href="https://cbn.com/article/israel/lone-israeli-voice-arabic-television" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
-                </div>
 
-                <div class="feature-card">
-                    <div>
-                        <h3>The Journey to the Fountain of Tears</h3>
-                        <p>An interview with Rick Wienecke, a Canadian-born Israeli sculptor based in Arad whose life’s work is the Fountain of Tears, an artistic dialogue between the suffering of the Holocaust and the Crucifixion. Rick tells Roberto Torres-Cedillo of CBN Israel how his search for God led him to Israel.</p>
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>The Lone Israeli Voice on Arabic Television</h3>
+                            <p class="slide-caption-small">Role: Wrote, Produced & Edited • 700 Club Israel (Jul 24, 2026)</p>
+                            <p>Ashley Key sits down with Idit Bar, the only Israeli woman who appears regularly on Arab platforms. Idit shares her story and talks about the spread of antisemitism and division with the Arab world. It was a harder interview, with background noise and a language barrier, so this one took some serious audio work in post.</p>
+                        </div>
+                        <a href="https://cbn.com/article/israel/lone-israeli-voice-arabic-television" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                     </div>
-                    <a href="https://cbn.com/article/jewish-culture/journey-fountain-tears" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
+
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>The Journey to the Fountain of Tears</h3>
+                            <p class="slide-caption-small">Role: Wrote, Produced & Edited • 700 Club Israel (Nov 20, 2026)</p>
+                            <p>An interview with Rick Wienecke, a Canadian-born Israeli sculptor based in Arad whose life’s work is the Fountain of Tears, an artistic dialogue between the suffering of the Holocaust and the Crucifixion. Rick tells Roberto Torres-Cedillo of CBN Israel how his search for God led him to Israel.</p>
+                        </div>
+                        <a href="https://cbn.com/article/jewish-culture/journey-fountain-tears" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
+                    </div>
                 </div>
             </div>
 
-            <h3 style="font-family: 'Cinzel', serif; font-size: 1.35rem; color: var(--accent); margin-bottom: 1.25rem; letter-spacing: 1px;">Stories I Voiced and Produced</h3>
-            <div class="card-grid" style="margin-bottom: 2.5rem;">
-                <div class="feature-card">
-                    <div>
-                        <h3>The Mission to Heal Israel’s Children</h3>
-                        <p>At the Shiloh Israel Children’s Fund, children and families traumatized by war and terror receive treatment to begin putting their lives back together. The story looks at the school, art therapy and therapeutic riding that help kids find their words and their confidence.</p>
+            <!-- 2. STORIES I VOICED AND PRODUCED CAROUSEL -->
+            <div class="work-carousel" id="voicedProducedCarousel" style="margin-bottom: 2.25rem;">
+                <div class="work-carousel-header">
+                    <h3>Stories I Voiced and Produced</h3>
+                    <div class="work-carousel-controls">
+                        <button type="button" class="work-carousel-btn" onclick="moveWorkSlide('voicedProducedCarousel', -1)" aria-label="Previous story">❮</button>
+                        <span class="work-carousel-counter" id="voicedProducedCarousel-counter">1 / 3</span>
+                        <button type="button" class="work-carousel-btn" onclick="moveWorkSlide('voicedProducedCarousel', 1)" aria-label="Next story">❯</button>
                     </div>
-                    <a href="https://cbn.com/article/healing/mission-heal-israels-children" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                 </div>
 
-                <div class="feature-card">
-                    <div>
-                        <h3>Together for Israel: Faiths Unite in Service</h3>
-                        <p>A Jewish pre-army academy helps non-Jewish Israelis acclimate to Israeli military culture. Jewish and Christian young people live and train side by side, breaking down stereotypes and building bonds.</p>
+                <div class="work-carousel-track">
+                    <div class="feature-card work-carousel-slide active">
+                        <div>
+                            <h3>The Mission to Heal Israel’s Children</h3>
+                            <p class="slide-caption-small">Role: Voiced & Produced • 700 Club Israel (Apr 24, 2026) & Jerusalem Dateline (May 5, 12 & 19, 2026)</p>
+                            <p>At the Shiloh Israel Children’s Fund, children and families traumatized by war and terror receive treatment to begin putting their lives back together. The story looks at the school, art therapy and therapeutic riding that help kids find their words and their confidence.</p>
+                        </div>
+                        <a href="https://cbn.com/article/healing/mission-heal-israels-children" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                     </div>
-                    <a href="https://cbn.com/article/israel/together-israel-faiths-unite-service" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
-                </div>
 
-                <div class="feature-card">
-                    <div>
-                        <h3>Returning to Israel, A Mother’s Hope</h3>
-                        <p>Valkis had life-saving heart surgery in Israel as a child, then returned years later when her own daughter needed a similar operation. Doctors then discovered her young son had the same heart defect as his mother and sister, and he is now being treated as well.</p>
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>Together for Israel: Faiths Unite in Service</h3>
+                            <p class="slide-caption-small">Role: Voiced & Produced • 700 Club Israel (Feb 27, 2026) & Jerusalem Dateline (Feb 24, 2026)</p>
+                            <p>A Jewish pre-army academy helps non-Jewish Israelis acclimate to Israeli military culture. Jewish and Christian young people live and train side by side, breaking down stereotypes and building bonds.</p>
+                        </div>
+                        <a href="https://cbn.com/article/israel/together-israel-faiths-unite-service" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                     </div>
-                    <a href="https://cbn.com/article/humanitarian/returning-israel-mothers-hope" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
-                </div>
-            </div>
 
-            <h3 style="font-family: 'Cinzel', serif; font-size: 1.35rem; color: var(--accent); margin-bottom: 1rem; letter-spacing: 1px;">Writing / Devotionals</h3>
-            <p class="about-text" style="margin-bottom: 2rem;">I also write devotionals for CBN.com, usually starting with something from everyday life, from football rivalries to a surprise home repair, and landing on what Scripture has to say about it. Here are a few of my favorites; you can find the rest on my CBN profile and my CBN author page.</p>
-
-            <div class="card-grid">
-                <div class="feature-card">
-                    <div>
-                        <h3>Grace for When You Fall Short</h3>
-                        <p>My yearly church fast and I have a history of falling short, and so did the disciples in Gethsemane (Matthew 26:36–46). Jesus meets our good intentions with grace.</p>
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>Returning to Israel, A Mother’s Hope</h3>
+                            <p class="slide-caption-small">Role: Voiced & Produced • 700 Club Israel (Oct 17, 2025)</p>
+                            <p>Valkis had life-saving heart surgery in Israel as a child, then returned years later when her own daughter needed a similar operation. Doctors then discovered her young son had the same heart defect as his mother and sister, and he is now being treated as well.</p>
+                        </div>
+                        <a href="https://cbn.com/article/humanitarian/returning-israel-mothers-hope" target="_blank" class="card-btn">Watch / Read on CBN.com</a>
                     </div>
-                    <a href="https://cbn.com/devotions/grace-when-you-fall-short" target="_blank" class="card-btn">Read Devotional</a>
-                </div>
-
-                <div class="feature-card">
-                    <div>
-                        <h3>The Prince of Peace Doubles Down on Division</h3>
-                        <p>A fantasy football league with my church friends shows how quickly division can happen. In Luke 12:49–53, Jesus says following Him brings a far deeper divide.</p>
-                    </div>
-                    <a href="https://cbn.com/devotions/prince-peace-doubles-down-division" target="_blank" class="card-btn">Read Devotional</a>
-                </div>
-
-                <div class="feature-card">
-                    <div>
-                        <h3>A Stranger in a Strange Land</h3>
-                        <p>A tale of finding my way to an airport in the Netherlands without speaking the language, and how, with God on our side, no obstacle can defeat us (Matthew 27:62–67).</p>
-                    </div>
-                    <a href="https://cbn.com/devotions/stranger-strange-land" target="_blank" class="card-btn">Read Devotional</a>
-                </div>
-
-                <div class="feature-card">
-                    <div>
-                        <h3>Exceptional Grace, Exceptional Gratitude</h3>
-                        <p>Some seats feel too good to belong to you. A look back at NBA All-Star weekends in the 1990s leads to Titus 2:11–15 and the grace that gives us a seat at God’s table.</p>
-                    </div>
-                    <a href="https://cbn.com/devotions/exceptional-grace-exceptional-gratitude" target="_blank" class="card-btn">Read Devotional</a>
-                </div>
-
-                <div class="feature-card">
-                    <div>
-                        <h3>God Always Keeps His Promises</h3>
-                        <p>From God’s promise to David in 2 Kings 8:19 to a personal story, a reminder that God keeps His promise never to leave or forsake us.</p>
-                    </div>
-                    <a href="https://cbn.com/devotions/god-always-keeps-his-promises" target="_blank" class="card-btn">Read Devotional</a>
-                </div>
-
-                <div class="feature-card">
-                    <div>
-                        <h3>The Thankful Heart</h3>
-                        <p>A home repair surprise right before Thanksgiving had me anything but grateful. This devotional draws on 1 Peter 3:15 about keeping hope and thankfulness when circumstances look bleak.</p>
-                    </div>
-                    <a href="https://cbn.com/devotions/thankful-heart" target="_blank" class="card-btn">Read Devotional</a>
                 </div>
             </div>
 
-            <p class="about-text" style="margin-top: 1.5rem;">Check out the rest of my devotionals at <a href="https://www1.cbn.com/profiles/Little-Aaron" target="_blank" style="color: var(--accent);">www1.cbn.com/profiles/Little-Aaron</a>.</p>
+            <!-- 3. WRITING / DEVOTIONALS CAROUSEL -->
+            <div class="work-carousel" id="devotionalsCarousel">
+                <div class="work-carousel-header">
+                    <h3>Writing / Devotionals</h3>
+                    <div class="work-carousel-controls">
+                        <button type="button" class="work-carousel-btn" onclick="moveWorkSlide('devotionalsCarousel', -1)" aria-label="Previous devotional">❮</button>
+                        <span class="work-carousel-counter" id="devotionalsCarousel-counter">1 / 6</span>
+                        <button type="button" class="work-carousel-btn" onclick="moveWorkSlide('devotionalsCarousel', 1)" aria-label="Next devotional">❯</button>
+                    </div>
+                </div>
+
+                <p class="about-text" style="margin-bottom: 1.25rem;">I also write daily devotionals for CBN.com, usually starting with something from everyday life, from football rivalries to a surprise home repair, and landing on what Scripture has to say about it. I’ve had 11 published so far. Here are a few of my favorites; you can find the rest on my CBN profile and my CBN author page.</p>
+
+                <div class="work-carousel-track">
+                    <div class="feature-card work-carousel-slide active">
+                        <div>
+                            <h3>Grace for When You Fall Short</h3>
+                            <p class="slide-caption-small">CBN Daily Devotional • Feb 12, 2026</p>
+                            <p>My yearly church fast and I have a history of falling short, and so did the disciples in Gethsemane (Matthew 26:36–46). Jesus meets our good intentions with grace.</p>
+                        </div>
+                        <a href="https://cbn.com/devotions/grace-when-you-fall-short" target="_blank" class="card-btn">Read Devotional</a>
+                    </div>
+
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>The Prince of Peace Doubles Down on Division</h3>
+                            <p class="slide-caption-small">CBN Daily Devotional • Apr 14, 2026</p>
+                            <p>A fantasy football league with my church friends shows how quickly division can happen. In Luke 12:49–53, Jesus says following Him brings a far deeper divide.</p>
+                        </div>
+                        <a href="https://cbn.com/devotions/prince-peace-doubles-down-division" target="_blank" class="card-btn">Read Devotional</a>
+                    </div>
+
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>A Stranger in a Strange Land</h3>
+                            <p class="slide-caption-small">CBN Daily Devotional • Feb 16, 2026</p>
+                            <p>A tale of finding my way to an airport in the Netherlands without speaking the language, and how, with God on our side, no obstacle can defeat us (Matthew 27:62–67).</p>
+                        </div>
+                        <a href="https://cbn.com/devotions/stranger-strange-land" target="_blank" class="card-btn">Read Devotional</a>
+                    </div>
+
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>Exceptional Grace, Exceptional Gratitude</h3>
+                            <p class="slide-caption-small">CBN Daily Devotional • Nov 1, 2026</p>
+                            <p>Some seats feel too good to belong to you. A look back at NBA All-Star weekends in the 1990s leads to Titus 2:11–15 and the grace that gives us a seat at God’s table.</p>
+                        </div>
+                        <a href="https://cbn.com/devotions/exceptional-grace-exceptional-gratitude" target="_blank" class="card-btn">Read Devotional</a>
+                    </div>
+
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>God Always Keeps His Promises</h3>
+                            <p class="slide-caption-small">CBN Daily Devotional • May 9, 2025</p>
+                            <p>From God’s promise to David in 2 Kings 8:19 to a personal story, a reminder that God keeps His promise never to leave or forsake us.</p>
+                        </div>
+                        <a href="https://cbn.com/devotions/god-always-keeps-his-promises" target="_blank" class="card-btn">Read Devotional</a>
+                    </div>
+
+                    <div class="feature-card work-carousel-slide">
+                        <div>
+                            <h3>The Thankful Heart</h3>
+                            <p class="slide-caption-small">CBN Daily Devotional • Nov 26, 2023</p>
+                            <p>A home repair surprise right before Thanksgiving had me anything but grateful. This devotional draws on 1 Peter 3:15 about keeping hope and thankfulness when circumstances look bleak.</p>
+                        </div>
+                        <a href="https://cbn.com/devotions/thankful-heart" target="_blank" class="card-btn">Read Devotional</a>
+                    </div>
+                </div>
+
+                <p class="about-text" style="margin-top: 1.25rem;">Check out the rest of my devotionals at <a href="https://www1.cbn.com/profiles/Little-Aaron" target="_blank" style="color: var(--accent);">www1.cbn.com/profiles/Little-Aaron</a>.</p>
+            </div>
+
+            <script>
+                const workCarousels = {};
+                document.querySelectorAll('.work-carousel').forEach(carousel => {
+                    const id = carousel.id;
+                    const slides = carousel.querySelectorAll('.work-carousel-slide');
+                    workCarousels[id] = {
+                        currentIndex: 0,
+                        slides,
+                        counter: document.getElementById(`${id}-counter`)
+                    };
+                });
+
+                function moveWorkSlide(carouselId, direction) {
+                    const wc = workCarousels[carouselId];
+                    if (!wc || !wc.slides.length) return;
+
+                    wc.slides[wc.currentIndex].classList.remove('active');
+                    wc.currentIndex = (wc.currentIndex + direction + wc.slides.length) % wc.slides.length;
+                    wc.slides[wc.currentIndex].classList.add('active');
+
+                    if (wc.counter) {
+                        wc.counter.textContent = `${wc.currentIndex + 1} / ${wc.slides.length}`;
+                    }
+                }
+            </script>
         </section>
-        
         <!-- PROJECTS & VENTURES -->
         <section>
             <h2>Creative Ventures &amp; Ministry</h2>
